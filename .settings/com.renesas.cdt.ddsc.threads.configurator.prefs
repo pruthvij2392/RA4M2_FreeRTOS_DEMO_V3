@@ -1,0 +1,15 @@
+collapse/module.driver.basic_on_usb.1034408401=false
+collapse/module.driver.basic_on_usb.31795200=false
+collapse/module.driver.hmsc_on_usb.301316380=false
+collapse/module.driver.hmsc_on_usb.877386593=false
+collapse/module.driver.i2c_on_iic_master.245831514=false
+collapse/module.driver.rm_block_media_on_rm_block_media_usb.1620283473=false
+collapse/module.driver.rm_block_media_on_rm_block_media_usb.2009610118=false
+collapse/module.driver.uart_on_sci_uart.777141282=false
+collapse/module.driver.uart_on_sci_uart.807800461=false
+collapse/module.freertos.freertosfat.1991615528=false
+collapse/module.freertos.freertosfat.665772757=false
+collapse/module.middleware.rm_freertos_plus_fat.1315551600=false
+collapse/module.middleware.rm_freertos_plus_fat.1968911775=false
+collapse/module.middleware.rm_vee_flash.1351845608=false
+eclipse.preferences.version=1

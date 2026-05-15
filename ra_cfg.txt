@@ -1,0 +1,572 @@
+FSP Configuration
+  Board "Custom User Board (Any Device)"
+  R7FA4M2AC3CFM
+    part_number: R7FA4M2AC3CFM
+    rom_size_bytes: 393216
+    ram_size_bytes: 131072
+    data_flash_size_bytes: 8192
+    package_style: LQFP
+    package_pins: 64
+    number of cores: 1
+    
+  R7FA4M2AC3CFM
+  RA4M2
+    series: 4
+    
+  RA4M2 Family
+    Enable inline BSP IRQ functions: Enabled
+    Security: Exceptions: Exception Response: Non-Maskable Interrupt
+    Security: Exceptions: BusFault, HardFault, and NMI Target: Secure State
+    Security: System Reset Request Accessibility: Secure State
+    Security: Exceptions: Prioritize Secure Exceptions: Disabled
+    Security: System Reset Status Accessibility: Both Secure and Non-Secure State
+    Security: Battery Backup Accessibility: Both Secure and Non-Secure State
+    Security: SRAM Accessibility: SRAM Protection: Both Secure and Non-Secure State
+    Security: SRAM Accessibility: SRAM ECC: Both Secure and Non-Secure State
+    Security: SRAM Accessibility: Standby RAM: Regions 7-0 are all Secure.
+    Security: BUS Accessibility: Bus Security Attribution Register A: Both Secure and Non-Secure State
+    Security: BUS Accessibility: Bus Security Attribution Register B: Both Secure and Non-Secure State
+    Security: Uninitialized Non-Secure Application Fallback: Enable Uninitialized Non-Secure Application Fallback
+    Startup C-Cache Line Size: 32 Bytes
+    Clocks: HOCO FLL Function: Disabled
+    Main Oscillator Wait Time: 8163 cycles
+    
+  RA4M2 Device Options
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: Enabled
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: Independent WDT: Start Mode: IWDT is stopped after a reset
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: Independent WDT: Timeout Period: 2048 cycles
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: Independent WDT: Dedicated Clock Frequency Divisor: 128
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: Independent WDT: Window End Position:  0% (no window end position)
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: Independent WDT: Window Start Position: 100% (no window start position)
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: Independent WDT: Reset Interrupt Request Select: Reset is enabled
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: Independent WDT: Stop Control: Stop counting when in Sleep,Snooze modec, or Software Standby
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: WDT: Start Mode Select: Stop WDT after a reset (register-start mode)
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: WDT: Timeout Period: 16384 cycles
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: WDT: Clock Frequency Division Ratio: 128
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: WDT: Window End Position:  0% (no window end position)
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: WDT: Window Start Position: 100% (no window start position)
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: WDT: Reset Interrupt Request: Reset
+    OFS Registers: OFS0 (Option Function Select Register 0) Settings: WDT: Stop Control: Stop counting when entering Sleep mode
+    OFS Registers: OFS1 (Option Function Select Register 1) Settings: Disabled
+    OFS Registers: OFS1 (Option Function Select Register 1) Settings: Voltage Detection 0 Circuit Start: Voltage monitor 0 reset is disabled after reset
+    OFS Registers: OFS1 (Option Function Select Register 1) Settings: Voltage Detection 0 Level: 2.80 V
+    OFS Registers: OFS1 (Option Function Select Register 1) Settings: HOCO Oscillation Enable: HOCO oscillation is disabled after reset
+    OFS Registers: BPS (Block Protect Setting Register) Settings: Disabled
+    OFS Registers: BPS (Block Protect Setting Register) Settings: BPS0: 
+    OFS Registers: PBPS (Permanent Block Protect Setting Register) Settings: Disabled
+    OFS Registers: PBPS (Permanent Block Protect Setting Register) Settings: PBPS0: 
+    OFS Registers: OFS1_SEC (Option Function Select Register 1 Secure) Settings: Enabled
+    OFS Registers: OFS1_SEC (Option Function Select Register 1 Secure) Settings: Voltage Detection 0 Circuit Start: Voltage monitor 0 reset is disabled after reset
+    OFS Registers: OFS1_SEC (Option Function Select Register 1 Secure) Settings: Voltage Detection 0 Level: 2.80 V
+    OFS Registers: OFS1_SEC (Option Function Select Register 1 Secure) Settings: HOCO Oscillation Enable: HOCO oscillation is disabled after reset
+    OFS Registers: BPS_SEC (Block Protect Setting Register Secure) Settings: Disabled
+    OFS Registers: BPS_SEC (Block Protect Setting Register Secure) Settings: BPS_SEC0: 
+    OFS Registers: PBPS_SEC (Permanent Block Protect Setting Register Secure) Settings: Disabled
+    OFS Registers: PBPS_SEC (Permanent Block Protect Setting Register Secure) Settings: PBPS_SEC0: 
+    OFS Registers: OFS1_SEL (OFS1 Security Attribution) Settings: Enabled
+    OFS Registers: OFS1_SEL (OFS1 Security Attribution) Settings: Voltage Detection 0 Level Security Attribution: VDSEL setting loads from OFS1_SEC
+    OFS Registers: OFS1_SEL (OFS1 Security Attribution) Settings: Voltage Detection 0 Circuit Start Security Attribution: LVDAS setting loads from OFS1_SEC
+    OFS Registers: BPS_SEL (BPS Security Attribution) Settings: Disabled
+    OFS Registers: BPS_SEL (BPS Security Attribution) Settings: BPS_SEL0: 
+    
+  RA4M2 event data
+  RA Common
+    Main stack size (bytes): 0x1000
+    Heap size (bytes): 0x1000
+    Bootloader Secondary XIP: Disabled
+    MCU Vcc (mV): 3300
+    Parameter checking: Disabled
+    Assert Failures: Return FSP_ERR_ASSERTION
+    Clock Registers not Reset Values during Startup: Disabled
+    Main Oscillator Populated: Populated
+    PFS Protect: Enabled
+    C Runtime Initialization : Enabled
+    Early BSP Initialization : Disabled
+    Main Oscillator Clock Source: Crystal or Resonator
+    Subclock Populated: Not Populated
+    Subclock Drive (Drive capacitance availability varies by MCU): Standard/Normal mode
+    Subclock Stabilization Time (ms): 1000
+    
+  Clocks
+    XTAL 24000000Hz
+    HOCO 20MHz
+    PLL Src: XTAL
+    PLL Div /3
+    PLL Mul x25.0
+    PLL2 Src: XTAL
+    PLL2 Div /2
+    PLL2 Mul x20.0
+    Clock Src: PLL
+    CLKOUT Disabled
+    USBCLK Src: PLL2
+    ICLK Div /2
+    PCLKA Div /2
+    PCLKB Div /4
+    PCLKC Div /4
+    PCLKD Div /2
+    FCLK Div /4
+    CLKOUT Div /2
+    USBCLK Div /5
+    
+  Pin Configurations
+    R7FA4M2AC3CFM.pincfg -> g_bsp_pin_cfg
+      AVCC0 56 ANALOG0_AVCC0 - - - - - - - - IO "Read only" - 
+      AVSS0 57 ANALOG0_AVSS0 - - - - - - - - IO "Read only" - 
+      P000 64 - - - - Disabled - - "ADC0: AN000; ICU0: IRQ06" - None - - 
+      P001 63 - - - - Disabled - - "ADC0: AN001; ICU0: IRQ07" - None - - 
+      P002 62 - - - - Disabled - - "ADC0: AN002; ICU0: IRQ08" - None - - 
+      P003 61 - - - - Disabled - - "ADC0: AN003" - None - - 
+      P004 60 - - - - Disabled - - "ADC0: AN004; ICU0: IRQ09" - None - - 
+      P013 54 - - - - Disabled - - "ADC0: AN011; ANALOG0: VREFL" - None - - 
+      P014 53 - - - - Disabled - - "ADC0: AN012; DAC0: DA0" - None - - 
+      P015 52 - - - - Disabled - - "ADC0: AN013; DAC1: DA1; ICU0: IRQ13" - None - - 
+      P100 48 - - - - Disabled - - "AGT0: AGTIO0; GPT_POEG0: GTETRGA; GPT5: GTIOC5B; ICU0: IRQ02; QSPI0: QSPCLK; SCI0: RXD0; SCI0: SCL0; SCI1: SCK1" - None - - 
+      P101 47 - - - - Disabled - - "AGT0: AGTEE0; GPT_POEG1: GTETRGB; GPT5: GTIOC5A; ICU0: IRQ01; QSPI0: QIO1; SCI0: SDA0; SCI0: TXD0; SCI1: CTSRTS1" - None - - 
+      P102 46 GPIO LED2 Low - "Output mode (Initial Low)" CMOS - "ADC0: ADTRG0; AGT0: AGTO0; CAN0: CRX0; GPT_OPS0: GTOWLO; GPT2: GTIOC2B; QSPI0: QIO0; SCI0: SCK0" - IO - - 
+      P103 45 - - - - Disabled - - "AGT2: AGTIO2; CAN0: CTX0; GPT_OPS0: GTOWUP; GPT2: GTIOC2A; QSPI0: QIO3; SCI0: CTSRTS0" - None - - 
+      P104 44 - - - - Disabled - - "AGT2: AGTEE2; GPT_POEG1: GTETRGB; GPT1: GTIOC1B; ICU0: IRQ01; QSPI0: QIO2" - None - - 
+      P105 43 - - - - Disabled - - "AGT2: AGTO2; GPT_POEG0: GTETRGA; GPT1: GTIOC1A; ICU0: IRQ00" - None - - 
+      P106 42 - - - - Disabled - - "AGT0: AGTOB0" - None - - 
+      P107 41 - - - - Disabled - - "AGT0: AGTOA0" - None - - 
+      P108 33 DEBUG0_SWDIO - Low - "Peripheral mode" CMOS None "AGT3: AGTOA3; DEBUG0: SWDIO; DEBUG0: TMS; GPT_OPS0: GTOULO; GPT0: GTIOC0B; SCI9: CTSRTS9; SPI0: SSLA0" - IO - - 
+      P109 34 GPIO LED3 Low - "Output mode (Initial Low)" CMOS - "AGT3: AGTOB3; CGC0: CLKOUT; DEBUG0: TDO; DEBUG0: TRACESWO; GPT_OPS0: GTOVUP; GPT1: GTIOC1A; SCI9: SDA9; SCI9: TXD9; SPI0: MOSIA" - IO - - 
+      P110 35 - - - - Disabled - - "AGT3: AGTEE3; DEBUG0: TDI; GPT_OPS0: GTOVLO; GPT1: GTIOC1B; ICU0: IRQ03; SCI2: CTSRTS2; SCI9: RXD9; SCI9: SCL9; SPI0: MISOA" - None - - 
+      P111 36 - - - - Disabled - - "AGT5: AGTOA5; GPT3: GTIOC3A; ICU0: IRQ04; SCI2: SCK2; SCI9: SCK9; SPI0: RSPCKA" - None - - 
+      P112 37 SCI2_TXD2 - Low - "Peripheral mode" CMOS None "AGT5: AGTOB5; GPT3: GTIOC3B; QSPI0: QSSL; SCI1: SCK1; SCI2: SDA2; SCI2: TXD2; SPI0: SSLA0; SSI0: SSIBCK0" - IO - - 
+      P113 38 SCI2_RXD2 - Low - "Peripheral mode" CMOS None "AGT5: AGTEE5; GPT2: GTIOC2A; SCI2: RXD2; SCI2: SCL2; SSI0: SSILRCK0" - IO - - 
+      P200 27 - - - - Disabled - - "ICU0: NMI" - None - - 
+      P201 26 GPIO LED1 - - "Output mode (Initial Low)" CMOS - "SYSTEM0: MD" - IO - - 
+      P205 23 SCI4_TXD4 - Low None "Peripheral mode" CMOS None "AGT1: AGTO1; CGC0: CLKOUT; CTSU0: TS01; GPT_OPS0: GTIV; GPT4: GTIOC4A; ICU0: IRQ01; IIC1: SCL1; SCI4: SDA4; SCI4: TXD4; SCI9: CTSRTS9; SDHI0: SD0DAT3; SPI0: SSLA0; SSI0: SSILRCK0; USB_FS0: USB_OVRCURA" - IO - - 
+      P206 22 SCI4_RXD4 - Low None "Peripheral mode" CMOS None "CTSU0: TS02; GPT_OPS0: GTIU; ICU0: IRQ00; IIC1: SDA1; SCI4: RXD4; SCI4: SCL4; SCI9: CTS9; SDHI0: SD0DAT2; SPI0: SSLA1; SSI0: SSIDATA0; USB_FS0: USB_VBUSEN" - IO - - 
+      P207 21 GPIO DEN2 High - "Output mode (Initial Low)" CMOS - "CTSU0: TSCAP; QSPI0: QSSL; SCI4: SDA4; SCI4: TXD4; SPI0: SSLA2" - IO - - 
+      P208 24 GPIO DEN1 Low - "Output mode (Initial Low)" CMOS - "GPT_OPS0: GTOVLO; QSPI0: QIO3; SDHI0: SD0DAT0" - IO - - 
+      P212 10 CGC0_EXTAL - Low None "Peripheral mode" CMOS None "AGT1: AGTEE1; CGC0: EXTAL; GPT_POEG3: GTETRGD; GPT0: GTIOC0B; ICU0: IRQ03; SCI1: RXD1; SCI1: SCL1" - IO - - 
+      P213 9 CGC0_XTAL - Low None "Peripheral mode" CMOS None "AGT2: AGTEE2; CGC0: XTAL; GPT_POEG2: GTETRGC; GPT0: GTIOC0A; ICU0: IRQ02; SCI1: SDA1; SCI1: TXD1" - IO - - 
+      P300 32 DEBUG0_SWCLK - Low - "Peripheral mode" CMOS None "DEBUG0: SWCLK; DEBUG0: TCK; GPT_OPS0: GTOUUP; GPT0: GTIOC0A; SPI0: SSLA1" - IO - - 
+      P301 31 GPIO CS_Pin High None "Output mode (Initial High)" CMOS - "AGT0: AGTIO0; GPT_OPS0: GTOULO; GPT4: GTIOC4B; ICU0: IRQ06; SCI2: RXD2; SCI2: SCL2; SCI9: CTSRTS9; SPI0: SSLA2" - IO - - 
+      P302 30 GPIO MISO_Pin - None "Input mode" - None "GPT_OPS0: GTOUUP; GPT4: GTIOC4A; ICU0: IRQ05; SCI2: SDA2; SCI2: TXD2; SPI0: SSLA3" - IO - - 
+      P303 29 GPIO MOSI_Pin High - "Output mode (Initial High)" CMOS - "GPT7: GTIOC7B; SCI9: CTS9" - IO - - 
+      P304 28 GPIO CLK_Pin High None "Output mode (Initial High)" CMOS - "AGT2: AGTEE2; GPT_OPS0: GTOWLO; GPT7: GTIOC7A; ICU0: IRQ09" - IO - - 
+      P400 1 IIC0_SCL0 - Medium None "Peripheral mode" CMOS None "AGT1: AGTIO1; GPT6: GTIOC6A; ICU0: IRQ00; IIC0: SCL0; SCI4: SCK4; SSI_COMMON0: AUDIO_CLK" - IO - - 
+      P401 2 IIC0_SDA0 - Medium None "Peripheral mode" CMOS None "CAN0: CTX0; GPT_POEG0: GTETRGA; GPT6: GTIOC6B; ICU0: IRQ05; IIC0: SDA0; SCI4: CTSRTS4" - IO - - 
+      P402 3 - - - - Disabled - - "AGT0: AGTIO0; AGT1: AGTIO1; AGT2: AGTIO2; AGT3: AGTIO3; CAC0: CACREF; CAN0: CRX0; ICU0: IRQ04; RTC0: RTCIC0; SCI4: CTS4; SSI_COMMON0: AUDIO_CLK" - None - - 
+      P407 16 USB_FS0_USB_VBUS - Low - "Peripheral mode" CMOS None "ADC0: ADTRG0; AGT0: AGTIO0; CTSU0: TS03; GPT6: GTIOC6A; IIC0: SDA0; RTC0: RTCOUT; SCI4: CTSRTS4; SPI0: SSLA3; USB_FS0: USB_VBUS" - IO - - 
+      P408 15 - - - - Disabled - - "AGT2: AGTOB2; CTSU0: TS04; GPT_OPS0: GTOWLO; GPT6: GTIOC6B; ICU0: IRQ07; IIC0: SCL0; SCI3: RXD3; SCI3: SCL3; SCI4: CTS4; USB_FS0: USB_ID" - None - - 
+      P409 14 - - - - Disabled - - "AGT2: AGTOA2; CTSU0: TS05; GPT_OPS0: GTOWUP; ICU0: IRQ06; SCI3: SDA3; SCI3: TXD3; USB_FS0: USB_EXICEN" - None - - 
+      P410 13 - - - - Disabled - - "AGT1: AGTOB1; CTSU0: TS06; GPT_OPS0: GTOVLO; ICU0: IRQ05; SCI0: RXD0; SCI0: SCL0; SCI3: SCK3; SDHI0: SD0DAT1" - None - - 
+      P411 12 ICU0_IRQ04 - - IRQ04 "IRQ mode" - None "AGT1: AGTOA1; CTSU0: TS07; GPT_OPS0: GTOVUP; ICU0: IRQ04; SCI0: SDA0; SCI0: TXD0; SCI3: CTSRTS3; SDHI0: SD0DAT0" - IO - - 
+      P500 49 - - - - Disabled - - "ADC0: AN016; AGT0: AGTOA0; CAC0: CACREF; GPT_OPS0: GTIU; QSPI0: QSPCLK; USB_FS0: USB_VBUSEN" - None - - 
+      RES 25 SYSTEM0_RES - - - - - - - - IO "Read only" - 
+      USBDM 18 USB_FS0_USB_DM - - - - - - - - IO "Read only" - 
+      USBDP 19 USB_FS0_USB_DP - - - - - - - - IO "Read only" - 
+      VBATT 4 SYSTEM0_VBATT - - - - - - - - IO "Read only" - 
+      VCC 11 SYSTEM0_VCC - - - - - - - - IO "Read only" - 
+      VCC 39 SYSTEM0_VCC - - - - - - - - IO "Read only" - 
+      VCC 50 SYSTEM0_VCC - - - - - - - - IO "Read only" - 
+      VCCUSB 20 USB_FS0_VCC_USB - - - - - - - - IO "Read only" - 
+      VCL0 5 SYSTEM0_VCL0 - - - - - - - - IO "Read only" - 
+      VREFH 55 ANALOG0_VREFH - - - - - - - - IO "Read only" - 
+      VREFH0 59 ANALOG0_VREFH0 - - - - - - - - IO "Read only" - 
+      VREFL0 58 ANALOG0_VREFL0 - - - - - - - - IO "Read only" - 
+      VSS 8 SYSTEM0_VSS - - - - - - - - IO "Read only" - 
+      VSS 40 SYSTEM0_VSS - - - - - - - - IO "Read only" - 
+      VSS 51 SYSTEM0_VSS - - - - - - - - IO "Read only" - 
+      VSSUSB 17 USB_FS0_VSS_USB - - - - - - - - IO "Read only" - 
+      XCIN 6 CGC0_XCIN - - - - - - - - IO "Read only" - 
+      XCOUT 7 CGC0_XCOUT - - - - - - - - IO "Read only" - 
+    
+  User Events
+    
+  User Event Links
+    
+  Linker Section Mappings
+    *(.bss.g_heap): RAM Uninitialized
+    *(.bss.g_main_stack): RAM Uninitialized
+    
+  Module "I/O Port (r_ioport)"
+    Parameter Checking: Default (BSP)
+    CCD Support: Not Supported
+    
+  Module "FreeRTOS Port (rm_freertos_port)"
+  Module "FreeRTOS Heap 4"
+  Module "FreeRTOS+FAT"
+    General: Has CWD: Enabled
+    General: CWD Thread Local Index: 0
+    Long Function Names: LFN Support: Enabled
+    Long Function Names: Include Short Name: Disabled
+    Long Function Names: Shortname Case: Disabled
+    Long Function Names: Unicode UTF16 Support: Disabled
+    Long Function Names: Unicode UTF8 Support: Disabled
+    General: FAT12 Support: Disabled
+    General: Optimise Unaligned Access: Disabled
+    Extra Options: Cache Write Through: Disabled
+    Extra Options: Write Both FATs: Disabled
+    Extra Options: Write Free Count: Disabled
+    General: Time Support: Disabled
+    General: Removable Media: Disabled
+    Extra Options: Mount Find Free: Disabled
+    Extra Options: File System Info Trusted: Disabled
+    Extra Options: Path Cache: Disabled
+    Extra Options: Path Cache Depth: 5
+    Extra Options: Hash Cache: Disabled
+    Extra Options: Hash Function: CRC16
+    Extra Options: mkdir Recursive: Disabled
+    Memory Allocation: Malloc: pvPortMalloc
+    Memory Allocation: Free: vPortFree
+    General: 64-bit Number Support: Disabled
+    General: Max Partitions: 4
+    General: Max File Systems: 4
+    General: Driver Busy Sleep (ms): 20
+    Logging: fprintf Support: Disabled
+    Logging: fprintf Buffer Length: 128
+    Logging: printf Function: 
+    Extra Options: Inline Memory Access: Disabled
+    Extra Options: FAT Check: Disabled
+    General: Max Filename: 129
+    Extra Options: Use deltree: Disabled
+    
+  Module "FreeRTOS+FAT Port for RA (rm_freertos_plus_fat)"
+    Parameter Checking: Default (BSP)
+    
+  Module "Block Media USB (rm_block_media_usb)"
+    Parameter Checking: Default (BSP)
+    
+  Module "USB HMSC (r_usb_hmsc)"
+    USB Hub Multi MSC: Disabled
+    
+  Module "USB (r_usb_basic)"
+    Parameter Checking: Default (BSP)
+    CL Only Mode: Disabled
+    CPU Bus Access Wait Cycles: Not Supported
+    Battery Charging: Not Supported
+    Power IC Shutdown Polarity: Active High
+    Dedicated Charging Port (DCP) Mode: Not Supported
+    Notifications for SET_INTERFACE/SET_FEATURE/CLEAR_FEATURE: Enabled
+    Double Buffering: Enabled
+    Continuous Transfer Mode: Not Supported
+    LDO Regulator: Not Supported
+    DMA/DTC Support: DMA Enabled
+    DMA/DTC Source Address: FS Address
+    DMA/DTC Destination Address: FS Address
+    USB Compliance Test mode: Disabled
+    USB TPL table name: NULL
+    
+  Module "Transfer (r_dmac)"
+    Parameter Checking: Default (BSP)
+    
+  Module "I2C Master (r_iic_master)"
+    Parameter Checking: Default (BSP)
+    DTC on Transmission and Reception: Disabled
+    10-bit slave addressing: Disabled
+    
+  Module "UART (r_sci_uart)"
+    Parameter Checking: Default (BSP)
+    FIFO Support: Disable
+    DTC Support: Disable
+    Flow Control Support: Disable
+    RS-485 Support: Enable
+    IrDA Support: Disabled
+    
+  Module "External IRQ (r_icu)"
+    Parameter Checking: Default (BSP)
+    
+  Module "Virtual EEPROM on Flash (rm_vee_flash)"
+    Parameter Checking: Default (BSP)
+    Reference Data Support: Disabled
+    Refresh Buffer Size: 32
+    
+  Module "Flash (r_flash_hp)"
+    Parameter Checking: Default (BSP)
+    Code Flash Programming Enable: Disabled
+    Data Flash Programming Enable: Enabled
+    
+  Module "Low/Programmable Voltage Detection (r_lvd)"
+    Parameter Checking: Default (BSP)
+    
+  FreeRTOS
+    General: Custom FreeRTOSConfig.h: 
+    General: Use Preemption: Enabled
+    General: Use Port Optimised Task Selection: Disabled
+    General: Use Tickless Idle: Disabled
+    Hooks: Use Idle Hook: Enabled
+    Hooks: Use Malloc Failed Hook: Disabled
+    Hooks: Use Daemon Task Startup Hook: Disabled
+    Hooks: Use Tick Hook: Disabled
+    General: Cpu Clock Hz: SystemCoreClock
+    General: Tick Rate Hz: 1000
+    General: Max Priorities: 5
+    General: Minimal Stack Size: 128
+    General: Max Task Name Len: 16
+    Stats: Use Trace Facility: Disabled
+    Stats: Use Stats Formatting Functions: Disabled
+    General: Use 16-bit Ticks: Disabled
+    General: Idle Should Yield: Enabled
+    General: Use Task Notifications: Enabled
+    General: Task Notification Array Entries: 1
+    General: Use Mutexes: Enabled
+    General: Use Recursive Mutexes: Enabled
+    General: Use Counting Semaphores: Enabled
+    Hooks: Check For Stack Overflow: Disabled
+    General: Queue Registry Size: 1
+    General: Use Queue Sets: Disabled
+    General: Use Time Slicing: Disabled
+    General: Use Newlib Reentrant: Disabled
+    General: Enable Backward Compatibility: Disabled
+    General: Num Thread Local Storage Pointers: 5
+    General: Stack Depth Type: uint32_t
+    General: Message Buffer Length Type: size_t
+    Memory Allocation: Clear Memory on Free: Disabled
+    Memory Allocation: Support Static Allocation: Disabled
+    Memory Allocation: Support Dynamic Allocation: Enabled
+    Memory Allocation: Total Heap Size: 51200
+    Memory Allocation: Application Allocated Heap: Disabled
+    Stats: Generate Run Time Stats: Disabled
+    Timers: Use Timers: Enabled
+    Timers: Timer Task Priority: 3
+    Timers: Timer Queue Length: 10
+    Timers: Timer Task Stack Depth: 128
+    General: Library Max Syscall Interrupt Priority: Priority 1
+    General: Assert: assert(x)
+    General: Include Application Defined Privileged Functions: Disabled
+    Optional Functions: vTaskPrioritySet() Function: Enabled
+    Optional Functions: uxTaskPriorityGet() Function: Enabled
+    Optional Functions: vTaskDelete() Function: Enabled
+    Optional Functions: vTaskSuspend() Function: Enabled
+    Optional Functions: xResumeFromISR() Function: Enabled
+    Optional Functions: vTaskDelayUntil() Function: Enabled
+    Optional Functions: vTaskDelay() Function: Enabled
+    Optional Functions: xTaskGetSchedulerState() Function: Enabled
+    Optional Functions: xTaskGetCurrentTaskHandle() Function: Enabled
+    Optional Functions: uxTaskGetStackHighWaterMark() Function: Disabled
+    Optional Functions: xTaskGetIdleTaskHandle() Function: Disabled
+    Optional Functions: eTaskGetState() Function: Disabled
+    Optional Functions: xEventGroupSetBitFromISR() Function: Enabled
+    Optional Functions: xTimerPendFunctionCall() Function: Disabled
+    Optional Functions: xTaskAbortDelay() Function: Disabled
+    Optional Functions: xTaskGetHandle() Function: Disabled
+    Optional Functions: xTaskResumeFromISR() Function: Enabled
+    RA: Hardware Stack Monitor: Disabled
+    Logging: Print String Function: vLoggingPrint(x)
+    Logging: Logging Include Time and Task Name: Disabled
+    Logging: Debug Logging Name: Log Name
+    Logging: Logging Level: LOG_NONE
+    
+  HAL
+    Instance "g_ioport I/O Port (r_ioport)"
+      Name: g_ioport
+      1st Port ELC Trigger Source: Disabled
+      2nd Port ELC Trigger Source: Disabled
+      3rd Port ELC Trigger Source: Disabled
+      4th Port ELC Trigger Source: Disabled
+      Pin Configuration Name: g_bsp_pin_cfg
+      
+    Instance "FreeRTOS Port (rm_freertos_port)"
+    Instance "FreeRTOS Heap 4"
+    Instance "FreeRTOS+FAT"
+      Instance "FreeRTOS+FAT Port for RA (rm_freertos_plus_fat)"
+        Name: g_rm_freertos_plus_fat0
+        Total Number of Sectors: 31293440
+        Sector Size (bytes): 512
+        Cache Size (bytes): 1024
+        Partition Number: 0
+        Callback: free_rtos_fat_callback
+        
+        Instance "g_rm_block_media0 Block Media USB (rm_block_media_usb)"
+          Name: g_rm_block_media0
+          Callback: rm_freertos_plus_fat_memory_callback
+          Pointer to user context: &g_rm_freertos_plus_fat0_ctrl
+          
+          Instance "g_hmsc0 USB HMSC (r_usb_hmsc)"
+            Name: g_hmsc0
+            Context name: g_rm_block_media0_ctrl
+            Callback name: rm_block_media_usb_callback
+            
+            Instance "g_basic0 USB (r_usb_basic)"
+              Name: g_basic0
+              USB Mode: Host mode
+              USB Speed: Full Speed
+              USB Module Number: USB_IP0 Port
+              USB Device Class: Host Mass Storage Class
+              USB Descriptor: NULL
+              USB Compliance Callback: NULL
+              USBFS Interrupt Priority: Priority 4
+              USBFS Resume Priority: Priority 4
+              USBFS D0FIFO Interrupt Priority: Priority 4
+              USBFS D1FIFO Interrupt Priority: Priority 4
+              USBHS Interrupt Priority: Not Supported
+              USBHS D0FIFO Interrupt Priority: Not Supported
+              USBHS D1FIFO Interrupt Priority: Not Supported
+              USB Callback: rm_block_media_usb_callback
+              USB Callback Context: g_rm_block_media0_ctrl
+              
+              Instance "g_transfer0 Transfer (r_dmac) USBFS FIFO 1 (DMA/DTC transfer request 1)"
+                Name: g_transfer0
+                Channel: 0
+                Mode: Block
+                Transfer Size: 2 Bytes
+                Destination Address Mode: Fixed
+                Source Address Mode: Incremented
+                Repeat Area (Unused in Normal Mode): Destination
+                Number of Transfers: 0
+                Number of Blocks (Valid only in Repeat,Block or Repeat-Block Mode): 0
+                Activation Source: USBFS FIFO 1 (DMA/DTC transfer request 1)
+                Callback: usb_ip0_d1fifo_callback
+                Transfer End Interrupt Priority: Priority 3
+                Interrupt Frequency: Interrupt after all transfers have completed
+                Offset value (Valid only when address mode is Offset addition): 0
+                Source Buffer Size: 1
+                
+              Instance "g_transfer1 Transfer (r_dmac) USBFS FIFO 0 (DMA/DTC transfer request 0)"
+                Name: g_transfer1
+                Channel: 1
+                Mode: Block
+                Transfer Size: 2 Bytes
+                Destination Address Mode: Incremented
+                Source Address Mode: Fixed
+                Repeat Area (Unused in Normal Mode): Source
+                Number of Transfers: 0
+                Number of Blocks (Valid only in Repeat,Block or Repeat-Block Mode): 0
+                Activation Source: USBFS FIFO 0 (DMA/DTC transfer request 0)
+                Callback: NULL
+                Transfer End Interrupt Priority: Priority 3
+                Interrupt Frequency: Interrupt after all transfers have completed
+                Offset value (Valid only when address mode is Offset addition): 0
+                Source Buffer Size: 1
+                
+    Instance "g_i2c_master0 I2C Master (r_iic_master)"
+      Name: g_i2c_master0
+      Channel: 0
+      Rate: Standard
+      Custom Rate (bps): 0
+      Rise Time (ns): 120
+      Fall Time (ns): 120
+      Duty Cycle (%): 50
+      Slave Address: 0x68
+      Address Mode: 7-Bit
+      Timeout Mode: Short Mode
+      Timeout during SCL Low: Enabled
+      Callback: g_i2c_master0_Callback
+      Interrupt Priority Level: Priority 12
+      
+    Instance "RS485_2_SCI4 UART (r_sci_uart)"
+      General: Name: RS485_2_SCI4
+      General: Channel: 4
+      General: Data Bits: 8bits
+      General: Parity: None
+      General: Stop Bits: 1bit
+      Baud: Baud Rate: 115200
+      Baud: Baud Rate Modulation: Disabled
+      Baud: Max Error (%): 5
+      Flow Control: CTS/RTS Selection: Hardware RTS
+      Flow Control: Software RTS Port: Disabled
+      Flow Control: Software RTS Pin: Disabled
+      Extra: Clock Source: Internal Clock
+      Extra: Start bit detection: Falling Edge
+      Extra: Noise Filter: Disable
+      Extra: Receive FIFO Trigger Level: Max
+      Extra: IrDA: Enable: Disabled
+      Extra: IrDA: RXD Polarity Switching: Normal
+      Extra: IrDA: TXD Polarity Switching: Normal
+      Extra: RS-485: DE Pin: Enable
+      Extra: RS-485: DE Pin Polarity: Active High
+      Extra: RS-485: DE Port Number: 02
+      Extra: RS-485: DE Pin Number: 07
+      Interrupts: Callback: RS485_2_SCI4_Callback
+      Interrupts: Receive Interrupt Priority: Priority 12
+      Interrupts: Transmit Data Empty Interrupt Priority: Priority 12
+      Interrupts: Transmit End Interrupt Priority: Priority 12
+      Interrupts: Error Interrupt Priority: Priority 12
+      
+    Instance "g_external_irq0 External IRQ (r_icu)"
+      Name: g_external_irq0
+      Channel: 4
+      Trigger: Rising
+      Digital Filtering: Disabled
+      Filter Source: PCLK filter
+      Digital Filtering Sample Clock (Only valid when Digital Filtering is Enabled): PCLK / 64
+      Callback: sqw_irq_callback
+      Pin Interrupt Priority: Priority 12
+      
+    Instance "display_SCI2 UART (r_sci_uart)"
+      General: Name: display_SCI2
+      General: Channel: 2
+      General: Data Bits: 8bits
+      General: Parity: None
+      General: Stop Bits: 1bit
+      Baud: Baud Rate: 115200
+      Baud: Baud Rate Modulation: Disabled
+      Baud: Max Error (%): 5
+      Flow Control: CTS/RTS Selection: Hardware RTS
+      Flow Control: Software RTS Port: Disabled
+      Flow Control: Software RTS Pin: Disabled
+      Extra: Clock Source: Internal Clock
+      Extra: Start bit detection: Falling Edge
+      Extra: Noise Filter: Disable
+      Extra: Receive FIFO Trigger Level: Max
+      Extra: IrDA: Enable: Disabled
+      Extra: IrDA: RXD Polarity Switching: Normal
+      Extra: IrDA: TXD Polarity Switching: Normal
+      Extra: RS-485: DE Pin: Disable
+      Extra: RS-485: DE Pin Polarity: Active High
+      Extra: RS-485: DE Port Number: Disabled
+      Extra: RS-485: DE Pin Number: Disabled
+      Interrupts: Callback: display_Callback
+      Interrupts: Receive Interrupt Priority: Priority 12
+      Interrupts: Transmit Data Empty Interrupt Priority: Priority 12
+      Interrupts: Transmit End Interrupt Priority: Priority 12
+      Interrupts: Error Interrupt Priority: Priority 12
+      
+    Instance "Virtual EEPROM on Flash (rm_vee_flash)"
+      Name: g_vee0
+      Record Max ID: 2
+      Number of Segments: 2
+      Start Address: BSP_FEATURE_FLASH_DATA_FLASH_START
+      Total Size: BSP_DATA_FLASH_SIZE_BYTES
+      Reference Data Size: 0
+      Callback: vee_callback
+      
+      Instance "g_flash0 Flash (r_flash_hp)"
+        Name: g_flash0
+        Data Flash Background Operation: Enabled
+        Callback: rm_vee_flash_callback
+        Flash Ready Interrupt Priority: Priority 2
+        Flash Error Interrupt Priority: Priority 2
+        
+    Instance "g_lvd0 Low/Programmable Voltage Detection (r_lvd)"
+      Name: g_lvd0
+      Monitor Number: 1
+      Digital Filter: Disabled
+      Voltage Threshold: Monitor 1 (2.99V)
+      Detection Response: Maskable interrupt
+      Voltage Slope: Falling voltage
+      Negation Delay: Delay from reset
+      Monitor Interrupt Callback: Lvd0_Callback
+      LVD Monitor Interrupt Priority: Priority 0 (highest)
+      
+  Thread "Main_task"
+    Symbol: Main_Task
+    Name: Main_task
+    Stack size (bytes): 1024
+    Priority: 1
+    Thread Context: NULL
+    Memory Allocation: Dynamic
+    Allocate Secure Context: Enable
+    
+  Thread "IOT_task"
+    Symbol: IOT_Task
+    Name: IOT_task
+    Stack size (bytes): 1024
+    Priority: 1
+    Thread Context: NULL
+    Memory Allocation: Dynamic
+    Allocate Secure Context: Enable
+    
+  Thread "USB_task"
+    Symbol: USB_Task
+    Name: USB_task
+    Stack size (bytes): 4096
+    Priority: 1
+    Thread Context: NULL
+    Memory Allocation: Dynamic
+    Allocate Secure Context: Enable
+    
