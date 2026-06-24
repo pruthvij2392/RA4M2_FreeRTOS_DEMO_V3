@@ -28,6 +28,7 @@ RM := rm -rf
 -include ra/fsp/src/r_icu/subdir.mk
 -include ra/fsp/src/r_flash_hp/subdir.mk
 -include ra/fsp/src/r_dmac/subdir.mk
+-include ra/fsp/src/r_adc/subdir.mk
 -include ra/fsp/src/bsp/mcu/ra4m2/subdir.mk
 -include ra/fsp/src/bsp/mcu/all/subdir.mk
 -include ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/subdir.mk
@@ -98,29 +99,29 @@ endif
 
 # Add inputs and outputs from these tool invocations to the build variables 
 SECONDARY_FLASH += \
-RA4M2_FreeRTOS_DEMO_V2.hex \
+RA4M2_FreeRTOS_DEMO_V3.hex \
 
 SECONDARY_SIZE += \
-RA4M2_FreeRTOS_DEMO_V2.siz \
+RA4M2_FreeRTOS_DEMO_V3.siz \
 
 
 # All Target
-all: RA4M2_FreeRTOS_DEMO_V2.elf secondary-outputs
+all: RA4M2_FreeRTOS_DEMO_V3.elf secondary-outputs
 
 # Tool invocations
-RA4M2_FreeRTOS_DEMO_V2.elf: $(OBJS) $(USER_OBJS) $(LINKER_SCRIPT)
-	$(file > RA4M2_FreeRTOS_DEMO_V2.elf.in,-mcpu=cortex-m33 -mthumb -mfloat-abi=hard -mfpu=fpv5-sp-d16 -O2 -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -fno-strict-aliasing -Wunused -Wuninitialized -Wall -Wextra -Wmissing-declarations -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -g -T "fsp.ld" -Xlinker --gc-sections -L "C:\\Users\\My Lenovo\\e2_studio\\workspace\\RA4M2_FreeRTOS_DEMO_V2/script" -Wl,-Map,"RA4M2_FreeRTOS_DEMO_V2.map" --specs=nano.specs -u _scanf_float -o "RA4M2_FreeRTOS_DEMO_V2.elf" -Wl,--start-group $(OBJS) $(USER_OBJS) $(LIBS) -Wl,--end-group)
-	@echo Building target: $@ && arm-none-eabi-gcc @"RA4M2_FreeRTOS_DEMO_V2.elf.in"
-RA4M2_FreeRTOS_DEMO_V2.hex: RA4M2_FreeRTOS_DEMO_V2.elf
-	arm-none-eabi-objcopy -O ihex "RA4M2_FreeRTOS_DEMO_V2.elf"  "RA4M2_FreeRTOS_DEMO_V2.hex"
-RA4M2_FreeRTOS_DEMO_V2.siz: RA4M2_FreeRTOS_DEMO_V2.elf
-	arm-none-eabi-size --format=berkeley "RA4M2_FreeRTOS_DEMO_V2.elf"
+RA4M2_FreeRTOS_DEMO_V3.elf: $(OBJS) $(USER_OBJS) $(LINKER_SCRIPT)
+	$(file > RA4M2_FreeRTOS_DEMO_V3.elf.in,-mcpu=cortex-m33 -mthumb -mfloat-abi=hard -mfpu=fpv5-sp-d16 -O2 -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -fno-strict-aliasing -Wunused -Wuninitialized -Wall -Wextra -Wmissing-declarations -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -g -T "fsp.ld" -Xlinker --gc-sections -L "C:\\Users\\swase\\e2_studio\\workspace\\RA4M2_FreeRTOS_DEMO_V3/script" -Wl,-Map,"RA4M2_FreeRTOS_DEMO_V3.map" --specs=nano.specs -u _printf_float -o "RA4M2_FreeRTOS_DEMO_V3.elf" -Wl,--start-group $(OBJS) $(USER_OBJS) $(LIBS) -Wl,--end-group)
+	@echo Building target: $@ && arm-none-eabi-gcc @"RA4M2_FreeRTOS_DEMO_V3.elf.in"
+RA4M2_FreeRTOS_DEMO_V3.hex: RA4M2_FreeRTOS_DEMO_V3.elf
+	arm-none-eabi-objcopy -O ihex "RA4M2_FreeRTOS_DEMO_V3.elf"  "RA4M2_FreeRTOS_DEMO_V3.hex"
+RA4M2_FreeRTOS_DEMO_V3.siz: RA4M2_FreeRTOS_DEMO_V3.elf
+	arm-none-eabi-size --format=berkeley "RA4M2_FreeRTOS_DEMO_V3.elf"
 # Other Targets
 clean:
 	-$(file > clean_file.tmp,  $(JMP_DEPS)  $(FSY_DEPS)  $(C_UPPER_DEPS)  $(SECONDARY_SIZE)  $(SRC_UPPER_DEPS)  $(P_UPPER_DEPS)  $(S_DEPS)  $(PP_UPPER_DEPS)  $(P_DEPS)  $(FSY_UPPER_DEPS)  $(C_DEPS)  $(SRC_DEPS)  $(JMP_UPPER_DEPS)  $(PP_DEPS)  $(SX_DEPS)  $(ASM_UPPER_DEPS)  $(SX_UPPER_DEPS)  $(OBJS)  $(SECONDARY_FLASH)  $(ASM_DEPS)  $(SREC)  $(S_UPPER_DEPS)  $(MAP) )
 	-@ xargs -P 2 -s 32000 -t -a clean_file.tmp $(RM)
 	-@$(RM) clean_file.tmp
-	-$(RM)  RA4M2_FreeRTOS_DEMO_V2.elf
+	-$(RM)  RA4M2_FreeRTOS_DEMO_V3.elf
 	-@echo ' '
 
 secondary-outputs: $(SECONDARY_FLASH) $(SECONDARY_SIZE)

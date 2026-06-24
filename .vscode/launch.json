@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": ".",
-      "program": "build/Debug/outDebug",
+      "cwd": "c:/Users/My Lenovo/e2_studio/workspace/RA4M2_FreeRTOS_DEMO_V3",
+      "program": "c:/Users/My Lenovo/e2_studio/workspace/RA4M2_FreeRTOS_DEMO_V3/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
